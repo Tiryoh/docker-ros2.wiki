@@ -4,7 +4,7 @@ Docker Hub: https://hub.docker.com/r/tiryoh/ros2/
 
 ## Build History
 
-* ~~[Crystal Clemmys](crystal.md)~~ deprecated
-* [Dashing Diademata](dashing.md)
-* [Eloquent Elusor](eloquent.md)
-* [Foxy Fitzroy](foxy.md)
+* ~~[Crystal Clemmys](crystal)~~ deprecated
+* [Dashing Diademata](dashing)
+* [Eloquent Elusor](eloquent)
+* [Foxy Fitzroy](foxy)
