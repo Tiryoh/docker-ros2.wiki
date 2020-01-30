@@ -7,6 +7,12 @@ Build Log: https://travis-ci.com/Tiryoh/docker_ros2/builds
 ## [`amd64-crystal`](https://github.com/Tiryoh/docker_ros2/blob/master/ubuntu/bionic/amd64/crystal/Dockerfile)
 
 <!-- add amd64 msg after this line -->
+* `a7079867dfbb`
+    * uploaded on 2020-01-01T01:18+09:00
+        * https://travis-ci.com/Tiryoh/docker_ros2/jobs/270812371
+    * snapshot
+        * [`amd64-crystal-20191231T1548`](https://hub.docker.com/layers/tiryoh/ros2/amd64-crystal-20191231T1548/images/sha256-a7079867dfbbb8c21ff7bb360c8d3135aa428d609c483a525d46cd5d5a759d49)
+
 * `694afad2abee`
     * uploaded on 2019-12-22T14:03+09:00
         * https://travis-ci.com/Tiryoh/docker_ros2/jobs/269511390
@@ -14,7 +20,6 @@ Build Log: https://travis-ci.com/Tiryoh/docker_ros2/builds
         * [`amd64-crystal-20191222T0433`](https://hub.docker.com/layers/tiryoh/ros2/amd64-crystal-20191222T0433/images/sha256-694afad2abee3975932b13cd229761d7241c02575b897648c7eb56e7727e7134)
 
 <!--
-amd64-crystal-20191231T1548
 amd64-crystal-20200104T1103
 amd64-crystal-20200104T1138
 amd64-crystal-20200111T1104
