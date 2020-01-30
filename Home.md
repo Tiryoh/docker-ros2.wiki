@@ -1,4 +1,4 @@
-# [ros2](https://hub.docker.com/r/tiryoh/ros2/)
+# unofficial ROS 2 Docker image
 
 Docker Hub: https://hub.docker.com/r/tiryoh/ros2/
 
