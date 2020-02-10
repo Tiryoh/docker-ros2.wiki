@@ -9,7 +9,7 @@ Build Log
 ## [`amd64-dashing`](https://github.com/Tiryoh/docker_ros2/blob/master/ubuntu/bionic/amd64/dashing/Dockerfile)
 
 <!-- add amd64-dashing msg after this line -->
-* ``
+* `11fdfe41f325`
     * uploaded on 2020-02-10T15:32+00:00
         * https://github.com/Tiryoh/docker_ros2/runs/436349106
     * snapshot
@@ -19,7 +19,7 @@ Build Log
 ## [`arm64-dashing`](https://github.com/Tiryoh/docker_ros2/blob/master/ubuntu/bionic/arm64/dashing/Dockerfile)
 
 <!-- add arm64-dashing msg after this line -->
-* ``
+* `27e287effc8a`
     * uploaded on 2020-02-10T15:32+00:00
         * https://github.com/Tiryoh/docker_ros2/runs/436349106
     * snapshot
