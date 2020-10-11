@@ -9,6 +9,11 @@ Build Log
 ## [`amd64-eloquent`](https://github.com/Tiryoh/docker_ros2/blob/master/ubuntu/bionic/amd64/eloquent/Dockerfile)
 
 <!-- add amd64-eloquent msg after this line -->
+* `dd5f6917b72e`
+    * uploaded on 2020-10-11T02:36+00:00
+        * https://github.com/Tiryoh/docker_ros2/runs/1237013139
+    * snapshot
+        * [`amd64-eloquent-20201011T0236`](https://hub.docker.com/layers/tiryoh/ros2/amd64-eloquent-20201011T0236/images/sha256-dd5f6917b72ee8966e0ad437e739e2fa680c5e549cddc12c590e2e83d49227a0)
 * `04a0f41b535b`
     * uploaded on 2020-10-04T02:36+00:00
         * https://github.com/Tiryoh/docker_ros2/runs/1204314373
@@ -193,6 +198,11 @@ Build Log
 ## [`arm64-eloquent`](https://github.com/Tiryoh/docker_ros2/blob/master/ubuntu/bionic/arm64/eloquent/Dockerfile)
 
 <!-- add arm64-eloquent msg after this line -->
+* `3ebde2e08b4a`
+    * uploaded on 2020-10-11T02:36+00:00
+        * https://github.com/Tiryoh/docker_ros2/runs/1237013139
+    * snapshot
+        * [`arm64-eloquent-20201011T0236`](https://hub.docker.com/layers/tiryoh/ros2/arm64-eloquent-20201011T0236/images/sha256-3ebde2e08b4a8a300116b1b5bfa668ec879a7c7f16b428d33f52f76da5939923)
 * `27ddd3998dbf`
     * uploaded on 2020-10-04T02:36+00:00
         * https://github.com/Tiryoh/docker_ros2/runs/1204314373
