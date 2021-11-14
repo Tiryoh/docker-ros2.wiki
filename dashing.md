@@ -9,6 +9,11 @@ Build Log
 ## [`amd64-dashing`](https://github.com/Tiryoh/docker_ros2/blob/master/ubuntu/bionic/amd64/dashing/Dockerfile)
 
 <!-- add amd64-dashing msg after this line -->
+* `b346ce9994af`
+    * uploaded on 2021-11-14T02:52+00:00
+        * https://github.com/Tiryoh/docker-ros2/runs/4201476331?check_suite_focus=true
+    * snapshot
+        * [`amd64-dashing-20211114T0252`](https://hub.docker.com/layers/tiryoh/ros2/amd64-dashing-20211114T0252/images/sha256-b346ce9994af65d02a79b6a65e2c42e551c372fffbb7bb693088688d068d55b4)
 * `9e81242d92d8`
     * uploaded on 2021-11-07T02:47+00:00
         * https://github.com/Tiryoh/docker-ros2/runs/4128706063?check_suite_focus=true
@@ -439,6 +444,11 @@ Build Log
 ## [`arm64-dashing`](https://github.com/Tiryoh/docker_ros2/blob/master/ubuntu/bionic/arm64/dashing/Dockerfile)
 
 <!-- add arm64-dashing msg after this line -->
+* `af43a0f9ee6a`
+    * uploaded on 2021-11-14T02:52+00:00
+        * https://github.com/Tiryoh/docker-ros2/runs/4201476331?check_suite_focus=true
+    * snapshot
+        * [`arm64-dashing-20211114T0252`](https://hub.docker.com/layers/tiryoh/ros2/arm64-dashing-20211114T0252/images/sha256-af43a0f9ee6aaf05b1b32e95675eeb5e116bc204101120a3d22c02af434c9ac8)
 * `f14491540c65`
     * uploaded on 2021-11-07T02:47+00:00
         * https://github.com/Tiryoh/docker-ros2/runs/4128706063?check_suite_focus=true
