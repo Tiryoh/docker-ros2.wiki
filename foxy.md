@@ -8,6 +8,11 @@ Build Log
 ## [`amd64-foxy`](https://github.com/Tiryoh/docker_ros2/blob/master/ubuntu/focal/amd64/foxy/Dockerfile)
 
 <!-- add amd64-foxy msg after this line -->
+* `9ef49e7e3f46`
+    * uploaded on 2021-11-28T02:55+00:00
+        * https://github.com/Tiryoh/docker-ros2/runs/4343406525?check_suite_focus=true
+    * snapshot
+        * [`amd64-foxy-20211128T0255`](https://hub.docker.com/layers/tiryoh/ros2/amd64-foxy-20211128T0255/images/sha256-9ef49e7e3f462585c841aca360557a2eb3f7de823c6f9db5d24f3f3eb7f6a23f)
 * `e2877ac74199`
     * uploaded on 2021-11-21T02:57+00:00
         * https://github.com/Tiryoh/docker-ros2/runs/4276232506?check_suite_focus=true
@@ -93,6 +98,11 @@ Build Log
 ## [`arm64-foxy`](https://github.com/Tiryoh/docker_ros2/blob/master/ubuntu/focal/arm64/foxy/Dockerfile)
 
 <!-- add arm64-foxy msg after this line -->
+* `a4a5e7acd0f2`
+    * uploaded on 2021-11-28T02:55+00:00
+        * https://github.com/Tiryoh/docker-ros2/runs/4343406525?check_suite_focus=true
+    * snapshot
+        * [`arm64-foxy-20211128T0255`](https://hub.docker.com/layers/tiryoh/ros2/arm64-foxy-20211128T0255/images/sha256-a4a5e7acd0f2368e43f4ec2583556fbd6093616c40fbc6bc6eecb70027f59466)
 * `1e27ce6ae2c4`
     * uploaded on 2021-11-21T02:57+00:00
         * https://github.com/Tiryoh/docker-ros2/runs/4276232506?check_suite_focus=true
