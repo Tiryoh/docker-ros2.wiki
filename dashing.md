@@ -6,6 +6,15 @@ Build Log
 * https://travis-ci.com/Tiryoh/docker_ros2/builds
 * https://github.com/Tiryoh/docker_ros2/actions?query=workflow%3ADeploy
 
+## [`dashing`](https://github.com/Tiryoh/docker-ros2/blob/master/dashing/Dockerfile)
+
+<!-- add dashing msg after this line -->
+
+
+
+<details>
+<summary>Archive</summary>
+
 ## [`amd64-dashing`](https://github.com/Tiryoh/docker_ros2/blob/master/ubuntu/bionic/amd64/dashing/Dockerfile)
 
 <!-- add amd64-dashing msg after this line -->
@@ -915,4 +924,5 @@ Build Log
     * snapshot
         * [`arm64-dashing-20200210T1532`](https://hub.docker.com/layers/tiryoh/ros2/arm64-dashing-20200210T1532/images/sha256-27e287effc8a30a5aa8f03160fcc411153c87e0d9365f3eaaf148ac5a3396ec3)
 
+</details>
 

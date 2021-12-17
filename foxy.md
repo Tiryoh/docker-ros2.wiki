@@ -5,6 +5,16 @@ Docker Hub: https://hub.docker.com/r/tiryoh/ros2/tags?page=1&name=foxy
 Build Log
 * https://github.com/Tiryoh/docker_ros2/actions?query=workflow%3ADeploy
 
+## [`foxy`](https://github.com/Tiryoh/docker-ros2/blob/master/foxy/Dockerfile)
+
+<!-- add foxy msg after this line -->
+
+
+
+<details>
+<summary>Archive</summary>
+
+
 ## [`amd64-foxy`](https://github.com/Tiryoh/docker_ros2/blob/master/ubuntu/focal/amd64/foxy/Dockerfile)
 
 <!-- add amd64-foxy msg after this line -->
@@ -205,4 +215,5 @@ Build Log
         * [`arm64-foxy-20210812T1151`](https://hub.docker.com/layers/tiryoh/ros2/arm64-foxy-20210812T1151/images/sha256-f3b0bf0f56c3a00fd4b14c060652bea31e5697433e2ce30e20002bcfa35fc1a1)
 
 
+</details>
 

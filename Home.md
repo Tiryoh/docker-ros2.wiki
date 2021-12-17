@@ -6,6 +6,7 @@ Docker Hub: https://hub.docker.com/r/tiryoh/ros2/
 
 * ~~[Bouncy Bolson](bouncy)~~ deprecated
 * ~~[Crystal Clemmys](crystal)~~ deprecated
-* [Dashing Diademata](dashing)
+* ~~[Dashing Diademata](dashing)~~ deprecated
 * ~~[Eloquent Elusor](eloquent)~~ deprecated
 * [Foxy Fitzroy](foxy)
+* [Galactic Geochelone](galactic)
