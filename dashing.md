@@ -9,6 +9,11 @@ Build Log
 ## [`dashing`](https://github.com/Tiryoh/docker-ros2/blob/master/dashing/Dockerfile)
 
 <!-- add dashing msg after this line -->
+* `1bc94adc8252`
+    * uploaded on 2022-07-10T03:13+00:00
+        * https://github.com/Tiryoh/docker-ros2/runs/7267762757?check_suite_focus=true
+    * snapshot
+        * [`dashing-20220710T0248`](https://hub.docker.com/r/tiryoh/ros2/tags?page=1&name=dashing-20220710T0248)
 * `3f43cd52cd45`
     * uploaded on 2022-07-03T03:10+00:00
         * https://github.com/Tiryoh/docker-ros2/runs/7165945065?check_suite_focus=true
