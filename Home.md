@@ -10,3 +10,4 @@ Docker Hub: https://hub.docker.com/r/tiryoh/ros2/
 * ~~[Eloquent Elusor](eloquent)~~ deprecated
 * [Foxy Fitzroy](foxy)
 * [Galactic Geochelone](galactic)
+* [Humble Hawksbill](humble)
