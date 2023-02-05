@@ -8,6 +8,11 @@ Build Log
 ## [`foxy`](https://github.com/Tiryoh/docker-ros2/blob/master/foxy/Dockerfile)
 
 <!-- add foxy msg after this line -->
+* `3348316938ef`
+    * uploaded on 2023-02-05T03:01+00:00
+        * https://github.com/Tiryoh/docker-ros2/actions/runs/4094532389/jobs/7060805855
+    * snapshot
+        * [`foxy-20230205T0228`](https://hub.docker.com/r/tiryoh/ros2/tags?page=1&name=foxy-20230205T0228)
 * `de8e724e779c`
     * uploaded on 2023-01-29T02:58+00:00
         * https://github.com/Tiryoh/docker-ros2/actions/runs/4034686007/jobs/6936082746
