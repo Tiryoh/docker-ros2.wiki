@@ -7,6 +7,11 @@ Build Log: https://travis-ci.com/Tiryoh/docker_ros2/builds
 ## [`crystal`](https://github.com/Tiryoh/docker-ros2/blob/master/crystal/Dockerfile)
 
 <!-- add crystal msg after this line -->
+* `3a13ef93593d`
+    * uploaded on 2023-09-10T02:13+00:00
+        * https://github.com/Tiryoh/docker-ros2/actions/runs/6134519691/job/16647388623
+    * snapshot
+        * [`crystal-20230910T0210`](https://hub.docker.com/r/tiryoh/ros2/tags?page=1&name=crystal-20230910T0210)
 * `30b013b0be9b`
     * uploaded on 2023-09-03T02:12+00:00
         * https://github.com/Tiryoh/docker-ros2/actions/runs/6061873453/job/16447506572
