@@ -8,6 +8,11 @@ Build Log
 ## [`galactic`](https://github.com/Tiryoh/docker-ros2/blob/master/galactic/Dockerfile)
 
 <!-- add galactic msg after this line -->
+* `a014f35c02b6`
+    * uploaded on 2024-08-30T03:41+00:00
+        * https://github.com/Tiryoh/docker-ros2/actions/runs/10626426865/job/29457933850
+    * snapshot
+        * [`galactic-20240830T0339`](https://hub.docker.com/r/tiryoh/ros2/tags?page=1&name=galactic-20240830T0339)
 * `b8a80e243d1f`
     * uploaded on 2024-08-25T02:25+00:00
         * https://github.com/Tiryoh/docker-ros2/actions/runs/10543390107/job/29211259626
