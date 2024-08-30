@@ -9,6 +9,11 @@ Build Log
 ## [`eloquent`](https://github.com/Tiryoh/docker-ros2/blob/master/eloquent/Dockerfile)
 
 <!-- add eloquent msg after this line -->
+* `a9dd7a772f9e`
+    * uploaded on 2024-08-30T04:05+00:00
+        * https://github.com/Tiryoh/docker-ros2/actions/runs/10626428247/job/29457937142
+    * snapshot
+        * [`eloquent-20240830T0339`](https://hub.docker.com/r/tiryoh/ros2/tags?page=1&name=eloquent-20240830T0339)
 * `4f54abc1a7b9`
     * uploaded on 2024-08-30T04:03+00:00
         * https://github.com/Tiryoh/docker-ros2/actions/runs/10626426865/job/29457933632
