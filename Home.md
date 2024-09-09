@@ -12,4 +12,4 @@ Docker Hub: https://hub.docker.com/r/tiryoh/ros2/
 * [Galactic Geochelone](galactic)
 * [Humble Hawksbill](humble)
 * [Iron Irwini](iron)
-* [Jazzy](jazzy)
+* [Jazzy Jalisco](jazzy)
