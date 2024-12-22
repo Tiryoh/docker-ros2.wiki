@@ -8,6 +8,11 @@ Build Log
 ## [`jazzy`](https://github.com/Tiryoh/docker-ros2/blob/master/jazzy/Dockerfile)
 
 <!-- add jazzy msg after this line -->
+* `48d983fc8279`
+    * uploaded on 2024-12-22T05:36+00:00
+        * https://github.com/Tiryoh/docker-ros2/actions/runs/12451125943/job/34758741723
+    * snapshot
+        * [`jazzy-20241222T0`](https://hub.docker.com/r/tiryoh/ros2/tags?page=1&name=jazzy-20241222T0)
 * `1c6c3026f34d`
     * uploaded on 2024-12-19T16:54+00:00
         * https://github.com/Tiryoh/docker-ros2/actions/runs/12415699580/job/34662650208
