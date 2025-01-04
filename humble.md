@@ -8,6 +8,11 @@ Build Log
 ## [`humble`](https://github.com/Tiryoh/docker-ros2/blob/master/humble/Dockerfile)
 
 <!-- add humble msg after this line -->
+* `9c03fd54ff91`
+    * uploaded on 2025-01-04T11:12+00:00
+        * https://github.com/Tiryoh/docker-ros2/actions/runs/12609836001/job/35143766660
+    * snapshot
+        * [`humble-20250104T1`](https://hub.docker.com/r/tiryoh/ros2/tags?page=1&name=humble-20250104T1)
 * `0f49d53f3bbb`
     * uploaded on 2024-12-29T04:37+00:00
         * https://github.com/Tiryoh/docker-ros2/actions/runs/12532377497/job/34951052043
