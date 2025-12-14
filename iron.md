@@ -8,6 +8,11 @@ Build Log
 ## [`iron`](https://github.com/Tiryoh/docker-ros2/blob/master/iron/Dockerfile)
 
 <!-- add iron msg after this line -->
+* `5aa908737d57`
+    * uploaded on 2025-12-14T04:53+00:00
+        * https://github.com/Tiryoh/docker-ros2/actions/runs/20202594887/job/57996555210
+    * snapshot
+        * [`iron-20251214T0425`](https://github.com/Tiryoh/docker-ros2/pkgs/container/ros2/610546016?tag=iron-20251214T0425)
 * `fee6804758a1`
     * uploaded on 2025-12-07T04:50+00:00
         * https://github.com/Tiryoh/docker-ros2/actions/runs/19998875099/job/57351194076
